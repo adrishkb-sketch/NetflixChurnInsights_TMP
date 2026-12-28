@@ -82,40 +82,7 @@ xychart-beta
 
 </details>
 
-## 🖼️ Visual gallery
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <b>Tier and fee vs churn</b><br/>
-      <a href="figures/06_tier_vs_churn.png">Open full size</a>
-    </td>
-    <td width="50%" align="center">
-      <b>Watch time vs churn</b><br/>
-      <a href="figures/07_watchtime_vs_churn.png">Open full size</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>Multivariate churn profiles</b><br/>
-      <a href="figures/11_churn_profiles.png">Open full size</a>
-    </td>
-    <td width="50%" align="center">
-      <b>Tenure cohorts</b><br/>
-      <a href="figures/16_tenure_churn.png">Open full size</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>Hypothesis register</b><br/>
-      <a href="figures/19_hypothesis_register.png">Open full size</a>
-    </td>
-    <td width="50%" align="center">
-      <b>Pricing integrity</b><br/>
-      <a href="figures/22_pricing_integrity.png">Open full size</a>
-    </td>
-  </tr>
-</table>
 ## 🧭 Methodology
 
 ```mermaid
