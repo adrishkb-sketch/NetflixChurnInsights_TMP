@@ -85,11 +85,37 @@ xychart-beta
 ## 🖼️ Visual gallery
 
 <table>
-<tr><td width="50%" align="center"><a href="figures/06_tier_vs_churn.png"><img src="figures/06_tier_vs_churn.png" width="100%" alt="Tier and fee vs churn"/></a><br/><sub><b>Tier and fee vs churn</b> · <a href="figures/06_tier_vs_churn.png">open full size</a></sub></td><td width="50%" align="center"><a href="figures/07_watchtime_vs_churn.png"><img src="figures/07_watchtime_vs_churn.png" width="100%" alt="Watch time vs churn"/></a><br/><sub><b>Watch time vs churn</b> · <a href="figures/07_watchtime_vs_churn.png">open full size</a></sub></td></tr>
-<tr><td width="50%" align="center"><a href="figures/11_churn_profiles.png"><img src="figures/11_churn_profiles.png" width="100%" alt="Multivariate churn profiles"/></a><br/><sub><b>Multivariate churn profiles</b> · <a href="figures/11_churn_profiles.png">open full size</a></sub></td><td width="50%" align="center"><a href="figures/16_tenure_churn.png"><img src="figures/16_tenure_churn.png" width="100%" alt="Tenure cohorts"/></a><br/><sub><b>Tenure cohorts</b> · <a href="figures/16_tenure_churn.png">open full size</a></sub></td></tr>
-<tr><td width="50%" align="center"><a href="figures/19_hypothesis_register.png"><img src="figures/19_hypothesis_register.png" width="100%" alt="Hypothesis register"/></a><br/><sub><b>Hypothesis register</b> · <a href="figures/19_hypothesis_register.png">open full size</a></sub></td><td width="50%" align="center"><a href="figures/22_pricing_integrity.png"><img src="figures/22_pricing_integrity.png" width="100%" alt="Pricing integrity"/></a><br/><sub><b>Pricing integrity</b> · <a href="figures/22_pricing_integrity.png">open full size</a></sub></td></tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Tier and fee vs churn</b><br/>
+      <a href="figures/06_tier_vs_churn.png">Open full size</a>
+    </td>
+    <td width="50%" align="center">
+      <b>Watch time vs churn</b><br/>
+      <a href="figures/07_watchtime_vs_churn.png">Open full size</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Multivariate churn profiles</b><br/>
+      <a href="figures/11_churn_profiles.png">Open full size</a>
+    </td>
+    <td width="50%" align="center">
+      <b>Tenure cohorts</b><br/>
+      <a href="figures/16_tenure_churn.png">Open full size</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Hypothesis register</b><br/>
+      <a href="figures/19_hypothesis_register.png">Open full size</a>
+    </td>
+    <td width="50%" align="center">
+      <b>Pricing integrity</b><br/>
+      <a href="figures/22_pricing_integrity.png">Open full size</a>
+    </td>
+  </tr>
 </table>
-
 ## 🧭 Methodology
 
 ```mermaid
