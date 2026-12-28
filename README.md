@@ -33,15 +33,11 @@ A streaming platform loses about one in five users. We analysed **50,000 users a
 
 | | What | Open on GitHub | Download |
 |---|---|---|---|
-| 📊 | Dataset (original CSV, unchanged) | [data/netflix_user_behavior_dataset.csv](data/netflix_user_behavior_dataset.csv) | [⬇️](data/netflix_user_behavior_dataset.csv?raw=true) |
-| 📓 | Jupyter notebook (executed, with all outputs) | [notebooks/netflix_user_behavior_eda.ipynb](notebooks/netflix_user_behavior_eda.ipynb) | [⬇️](notebooks/netflix_user_behavior_eda.ipynb?raw=true) |
-| 📄 | Project report (PDF, 5 pages) | [report/Netflix_Churn_Report.pdf](report/Netflix_Churn_Report.pdf) | [⬇️](report/Netflix_Churn_Report.pdf?raw=true) |
-| 🎞️ | Presentation: 60 slides (PowerPoint, animated) | [presentation/Cortex_Prime_Netflix_Churn_60_Slides.pptx](presentation/Cortex_Prime_Netflix_Churn_60_Slides.pptx) | [⬇️](presentation/Cortex_Prime_Netflix_Churn_60_Slides.pptx?raw=true) |
-| 🧾 | Presentation: 60 slides (PDF) | [presentation/Cortex_Prime_Netflix_Churn_60_Slides.pdf](presentation/Cortex_Prime_Netflix_Churn_60_Slides.pdf) | [⬇️](presentation/Cortex_Prime_Netflix_Churn_60_Slides.pdf?raw=true) |
-| 🎤 | Oral lecture script + examiner Q&A (PDF) | [presentation/Cortex_Prime_Oral_Lecture_Script.pdf](presentation/Cortex_Prime_Oral_Lecture_Script.pdf) | [⬇️](presentation/Cortex_Prime_Oral_Lecture_Script.pdf?raw=true) |
-| 🎯 | Short pitch: 10 slides (PowerPoint) | [presentation/Netflix_Churn_Presentation.pptx](presentation/Netflix_Churn_Presentation.pptx) | [⬇️](presentation/Netflix_Churn_Presentation.pptx?raw=true) |
-| 🧮 | Headline numbers (JSON) | [figures/key_metrics.json](figures/key_metrics.json) | [⬇️](figures/key_metrics.json?raw=true) |
-| 📦 | Python requirements | [requirements.txt](requirements.txt) | [⬇️](requirements.txt?raw=true) |
+| 📊 | Dataset (original CSV, unchanged) | [data/netflix_user_behavior_dataset.csv](netflix_user_behavior_dataset.csv) | [⬇️](netflix_user_behavior_dataset.csv?raw=true) |
+| 📓 | Jupyter notebook (executed, with all outputs) | [netflix_user_behavior_eda.ipynb](netflix_user_behavior_eda.ipynb) | [⬇️](netflix_user_behavior_eda.ipynb?raw=true) |
+| 🎞️ | Presentation: 60 slides (PowerPoint, animated) | [Cortex_Prime_Netflix_Churn_60_Slides.pptx](Cortex_Prime_Netflix_Churn_60_Slides.pptx) | [⬇️](Cortex_Prime_Netflix_Churn_60_Slides.pptx?raw=true) |
+| 🧾 | Presentation: 60 slides (PDF) | [Cortex_Prime_Netflix_Churn_60_Slides.pdf](Cortex_Prime_Netflix_Churn_60_Slides.pdf) | [⬇️](Cortex_Prime_Netflix_Churn_60_Slides.pdf?raw=true) |
+
 
 ## 🔑 Key findings
 
